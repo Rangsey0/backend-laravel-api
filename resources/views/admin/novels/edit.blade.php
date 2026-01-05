@@ -5,7 +5,7 @@
 <h3>Edit Novel</h3>
 
 
-<form method="POST" action="{{ route('novels.update',$novel->id) }}">
+<form method="POST" action="{{ route('admin.novels.update',$novel->id) }}">
     @csrf
     @method('PUT')
 

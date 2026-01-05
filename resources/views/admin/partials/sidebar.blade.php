@@ -9,23 +9,23 @@
             📊 <span>Dashboard</span>
         </a>
 
-        <a href="{{ route('novels.index') }}"
-            class="{{ request()->routeIs('novels.*') ? 'active' : '' }}">
+        <a href="{{ route('admin.novels.index') }}"
+            class="{{ request()->routeIs('admin.novels.*') ? 'active' : '' }}">
             📚 <span>Novels</span>
         </a>
 
         <a href="#"
-            class="{{ request()->routeIs('chapters.*') ? 'active' : '' }}">
+            class="{{ request()->routeIs('admin.chapters.*') ? 'active' : '' }}">
             📖 <span>Chapters</span>
         </a>
 
         <a href="#"
-            class="{{ request()->routeIs('users.*') ? 'active' : '' }}">
+            class="{{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
             👤 <span>Users</span>
         </a>
-
     </nav>
 </div>
+
 
 <style>
     .sidebar {

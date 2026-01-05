@@ -80,7 +80,7 @@
 
 <div class="d-flex justify-content-between align-items-center mb-4">
     <h3 class="page-title">📚 Novels</h3>
-    <a href="{{ route('novels.create') }}" class="btn btn-add">
+    <a href="{{ route('admin.novels.create') }}" class="btn btn-add">
         ➕ Add Novel
     </a>
 </div>
@@ -107,12 +107,12 @@
                         </span>
                     </td>
                     <td class="text-end">
-                        <a href="{{ route('novels.edit',$novel->id) }}"
+                        <a href="{{ route('admin.novels.edit',$novel->id) }}"
                             class="btn btn-edit btn-sm">
                             Edit
                         </a>
 
-                        <form action="{{ route('novels.destroy',$novel->id) }}"
+                        <form action="{{ route('admin.novels.destroy',$novel->id) }}"
                             method="POST"
                             class="d-inline">
                             @csrf

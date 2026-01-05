@@ -45,7 +45,7 @@ class NovelController extends Controller
         Novel::create($data);
 
         return redirect()
-            ->route('novels.index')
+            ->route('admin.novels.index')
             ->with('success', 'Novel created successfully');
     }
 
@@ -76,7 +76,7 @@ class NovelController extends Controller
         $novel->update($data);
 
         return redirect()
-            ->route('novels.index')
+            ->route('admin.novels.index')
             ->with('success', 'Novel updated successfully');
     }
 
@@ -88,7 +88,7 @@ class NovelController extends Controller
         $novel->delete();
 
         return redirect()
-            ->route('novels.index')
+            ->route('admin.novels.index')
             ->with('success', 'Novel deleted successfully');
     }
 }

@@ -62,7 +62,7 @@
                     <h3>➕ Add Novel</h3>
 
                     <form method="POST"
-                        action="{{ route('novels.store') }}"
+                        action="{{ route('admin.novels.store') }}"
                         enctype="multipart/form-data"
                         class="dark-form">
                         @csrf
